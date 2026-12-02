@@ -8,95 +8,76 @@
     "description": "Cross-sectional momentum: hold top-decile names by trailing formation-month return (skip 1m), equal weight.",
     "promoted_on": "2026-10-07",
     "promotions_to_date": 2,
-    "runs_to_date": 42
+    "runs_to_date": 43
   },
   "oos_evidence": {
     "window_months": 12,
     "note": "walk-forward out-of-sample, net of full Indian costs; past OOS performance does not predict future returns",
-    "total_return": -0.0393,
-    "cagr": -0.0364,
-    "sharpe": -0.07,
-    "max_drawdown": -0.2249,
+    "total_return": -0.1693,
+    "cagr": -0.1574,
+    "sharpe": -0.816,
+    "max_drawdown": -0.2606,
     "num_roundtrips": 0,
     "win_rate": 0.0,
     "profit_factor": 0.0,
-    "total_costs": 1172.86,
+    "total_costs": 1152.49,
     "num_rebalances": 4
   },
   "oos_equity": [
     [
-      1764460800000,
+      1767139200000,
       100000.0
     ],
     [
-      1767139200000,
-      102790.38
-    ],
-    [
       1769817600000,
-      106335.31
+      98251.03
     ],
     [
       1772236800000,
-      112988.75
+      96766.79
     ],
     [
       1774915200000,
-      98720.05
+      86934.81
     ],
     [
       1777507200000,
-      107161.54
+      92775.38
     ],
     [
       1780185600000,
-      103963.16
+      86155.83
     ],
     [
       1782777600000,
-      100871.38
+      80698.57
     ],
     [
       1785456000000,
-      100627.01
+      76722.75
     ],
     [
       1788134400000,
-      97924.61
+      73939.15
     ],
     [
       1790726400000,
-      90763.01
+      73983.11
     ],
     [
       1793404800000,
-      87575.26
+      80963.88
     ],
     [
       1795996800000,
-      96067.9
+      84852.16
+    ],
+    [
+      1798675200000,
+      83067.3
     ]
   ],
   "history": [
-    {
-      "date": "2026-10-20",
-      "champion": [
-        "xsmom",
-        {
-          "formation": 3,
-          "hold": 3
-        }
-      ],
-      "challenger": [
-        "ts_mom",
-        {
-          "lookback": 12
-        },
-        -0.343
-      ],
-      "promoted": false,
-      "reason": "challenger ts_mom failed minimum OOS gates (ret=-0.0677, dd=-0.1093, rebal=12) -- champion stays"
-    },
     {
       "date": "2026-10-21",
       "champion": [
@@ -654,6 +635,25 @@
       ],
       "promoted": false,
       "reason": "challenger ts_mom failed minimum OOS gates (ret=-0.0122, dd=-0.1093, rebal=12) -- champion stays"
+    },
+    {
+      "date": "2026-12-02",
+      "champion": [
+        "xsmom",
+        {
+          "formation": 3,
+          "hold": 3
+        }
+      ],
+      "challenger": [
+        "ts_mom",
+        {
+          "lookback": 12
+        },
+        0.069
+      ],
+      "promoted": false,
+      "reason": "challenger ts_mom failed minimum OOS gates (ret=-0.0033, dd=-0.1093, rebal=12) -- champion stays"
     }
   ]
 }
