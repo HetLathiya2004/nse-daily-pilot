@@ -1,12 +1,11 @@
 {
-  "signal_date": "2026-12-08",
-  "generated_at_utc": "2026-12-08T22:40:43.902943+00:00",
-  "generated_at_ist": "2026-12-09T04:10:43.902943+05:30",
-  "data_through": "2026-12-07",
-  "strategy": "xsmom",
+  "signal_date": "2026-12-09",
+  "generated_at_utc": "2026-12-10T01:47:36.170743+00:00",
+  "generated_at_ist": "2026-12-10T07:17:36.170743+05:30",
+  "data_through": "2026-12-08",
+  "strategy": "ts_mom",
   "params": {
-    "formation": 3,
-    "hold": 3
+    "lookback": 12
   },
   "as_of_month": "2026-11",
   "next_rebalance_month": "2026-12",
@@ -28,79 +27,535 @@
   },
   "positions": [
     {
-      "symbol": "HDFCBANK.NS",
+      "symbol": "ADANIENT.NS",
       "direction": "long",
-      "strategy_weight": 0.25,
-      "formation_return": 0.2331,
-      "entry_ref": 869.0,
+      "strategy_weight": 0.0357,
+      "formation_return": 0.1579,
+      "entry_ref": 2566.8,
       "entry_note": "previous close; backtest fills at next session open",
-      "atr14": 19.17,
-      "stop_loss": 830.66,
-      "target": 945.67,
-      "qty": 26,
-      "notional_rs": 22594.0,
-      "risk_rs": 996.76,
+      "atr14": 70.67,
+      "stop_loss": 2425.45,
+      "target": 2849.5,
+      "qty": 7,
+      "notional_rs": 17967.6,
+      "risk_rs": 989.45,
       "trailing_12m": {
-        "total_return": -0.1233,
-        "sharpe": -0.43,
-        "max_drawdown": -0.3138
+        "total_return": 0.1353,
+        "sharpe": 0.529,
+        "max_drawdown": -0.2294
       }
     },
     {
-      "symbol": "KOTAKBANK.NS",
+      "symbol": "ADANIPORTS.NS",
       "direction": "long",
-      "strategy_weight": 0.25,
-      "formation_return": 0.2197,
-      "entry_ref": 522.4,
+      "strategy_weight": 0.0357,
+      "formation_return": 0.2274,
+      "entry_ref": 1907.1,
       "entry_note": "previous close; backtest fills at next session open",
-      "atr14": 11.99,
-      "stop_loss": 498.41,
-      "target": 570.38,
-      "qty": 41,
-      "notional_rs": 21418.4,
-      "risk_rs": 983.56,
+      "atr14": 43.85,
+      "stop_loss": 1819.39,
+      "target": 2082.51,
+      "qty": 11,
+      "notional_rs": 20978.1,
+      "risk_rs": 964.76,
       "trailing_12m": {
-        "total_return": 0.2316,
-        "sharpe": 1.036,
-        "max_drawdown": -0.2033
+        "total_return": 0.2513,
+        "sharpe": 0.888,
+        "max_drawdown": -0.1698
       }
     },
     {
-      "symbol": "ITC.NS",
+      "symbol": "APOLLOHOSP.NS",
       "direction": "long",
-      "strategy_weight": 0.25,
-      "formation_return": 0.2155,
-      "entry_ref": 304.5,
+      "strategy_weight": 0.0357,
+      "formation_return": 0.2428,
+      "entry_ref": 9350.0,
       "entry_note": "previous close; backtest fills at next session open",
-      "atr14": 6.3,
-      "stop_loss": 291.89,
-      "target": 329.71,
-      "qty": 79,
-      "notional_rs": 24055.5,
-      "risk_rs": 995.94,
+      "atr14": 194.83,
+      "stop_loss": 8960.34,
+      "target": 10129.32,
+      "qty": 2,
+      "notional_rs": 18700.0,
+      "risk_rs": 779.32,
       "trailing_12m": {
-        "total_return": -0.21,
-        "sharpe": -0.89,
-        "max_drawdown": -0.3435
+        "total_return": 0.2862,
+        "sharpe": 1.25,
+        "max_drawdown": -0.162
+      }
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0878,
+      "entry_ref": 1427.0,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 34.4,
+      "stop_loss": 1358.2,
+      "target": 1564.6,
+      "qty": 14,
+      "notional_rs": 19978.0,
+      "risk_rs": 963.21,
+      "trailing_12m": {
+        "total_return": 0.1195,
+        "sharpe": 0.561,
+        "max_drawdown": -0.1723
+      }
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.1791,
+      "entry_ref": 10250.0,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 267.42,
+      "stop_loss": 9715.15,
+      "target": 11319.7,
+      "qty": 1,
+      "notional_rs": 10250.0,
+      "risk_rs": 534.85,
+      "trailing_12m": {
+        "total_return": 0.1427,
+        "sharpe": 0.659,
+        "max_drawdown": -0.2204
+      }
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0643,
+      "entry_ref": 1080.5,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 30.49,
+      "stop_loss": 1019.51,
+      "target": 1202.47,
+      "qty": 16,
+      "notional_rs": 17288.0,
+      "risk_rs": 975.78,
+      "trailing_12m": {
+        "total_return": 0.0647,
+        "sharpe": 0.355,
+        "max_drawdown": -0.2352
+      }
+    },
+    {
+      "symbol": "BEL.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0029,
+      "entry_ref": 409.25,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 9.36,
+      "stop_loss": 390.53,
+      "target": 446.68,
+      "qty": 53,
+      "notional_rs": 21690.25,
+      "risk_rs": 991.91,
+      "trailing_12m": {
+        "total_return": -0.0137,
+        "sharpe": 0.071,
+        "max_drawdown": -0.2262
       }
     },
     {
       "symbol": "BHARTIARTL.NS",
       "direction": "long",
-      "strategy_weight": 0.25,
-      "formation_return": 0.1846,
-      "entry_ref": 2055.0,
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0341,
+      "entry_ref": 2033.8,
       "entry_note": "previous close; backtest fills at next session open",
-      "atr14": 45.33,
-      "stop_loss": 1964.33,
-      "target": 2236.33,
+      "atr14": 44.67,
+      "stop_loss": 1944.47,
+      "target": 2212.47,
       "qty": 11,
-      "notional_rs": 22605.0,
-      "risk_rs": 997.33,
+      "notional_rs": 22371.8,
+      "risk_rs": 982.66,
       "trailing_12m": {
-        "total_return": -0.0099,
-        "sharpe": 0.064,
+        "total_return": -0.0145,
+        "sharpe": 0.042,
         "max_drawdown": -0.182
+      }
+    },
+    {
+      "symbol": "COALINDIA.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.1085,
+      "entry_ref": 391.1,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 6.86,
+      "stop_loss": 377.39,
+      "target": 418.52,
+      "qty": 63,
+      "notional_rs": 24639.3,
+      "risk_rs": 863.86,
+      "trailing_12m": {
+        "total_return": 0.0987,
+        "sharpe": 0.511,
+        "max_drawdown": -0.1712
+      }
+    },
+    {
+      "symbol": "DRREDDY.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0928,
+      "entry_ref": 1446.8,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 30.0,
+      "stop_loss": 1386.8,
+      "target": 1566.8,
+      "qty": 16,
+      "notional_rs": 23148.8,
+      "risk_rs": 959.96,
+      "trailing_12m": {
+        "total_return": 0.1554,
+        "sharpe": 0.708,
+        "max_drawdown": -0.1693
+      }
+    },
+    {
+      "symbol": "EICHERMOT.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.1561,
+      "entry_ref": 8246.0,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 192.59,
+      "stop_loss": 7860.82,
+      "target": 9016.37,
+      "qty": 2,
+      "notional_rs": 16492.0,
+      "risk_rs": 770.37,
+      "trailing_12m": {
+        "total_return": 0.1694,
+        "sharpe": 0.702,
+        "max_drawdown": -0.1958
+      }
+    },
+    {
+      "symbol": "ETERNAL.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.2722,
+      "entry_ref": 379.4,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 9.63,
+      "stop_loss": 360.14,
+      "target": 417.92,
+      "qty": 51,
+      "notional_rs": 19349.4,
+      "risk_rs": 982.17,
+      "trailing_12m": {
+        "total_return": 0.2584,
+        "sharpe": 0.846,
+        "max_drawdown": -0.2901
+      }
+    },
+    {
+      "symbol": "GRASIM.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.1861,
+      "entry_ref": 3119.1,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 74.65,
+      "stop_loss": 2969.8,
+      "target": 3417.71,
+      "qty": 6,
+      "notional_rs": 18714.6,
+      "risk_rs": 895.83,
+      "trailing_12m": {
+        "total_return": 0.1455,
+        "sharpe": 0.689,
+        "max_drawdown": -0.1549
+      }
+    },
+    {
+      "symbol": "HINDALCO.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.1531,
+      "entry_ref": 924.7,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 22.61,
+      "stop_loss": 879.49,
+      "target": 1015.13,
+      "qty": 22,
+      "notional_rs": 20343.4,
+      "risk_rs": 994.68,
+      "trailing_12m": {
+        "total_return": 0.1464,
+        "sharpe": 0.618,
+        "max_drawdown": -0.2395
+      }
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.2236,
+      "entry_ref": 1666.5,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 36.48,
+      "stop_loss": 1593.54,
+      "target": 1812.43,
+      "qty": 13,
+      "notional_rs": 21664.5,
+      "risk_rs": 948.53,
+      "trailing_12m": {
+        "total_return": 0.2089,
+        "sharpe": 0.959,
+        "max_drawdown": -0.1608
+      }
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.1549,
+      "entry_ref": 1353.3,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 28.82,
+      "stop_loss": 1295.66,
+      "target": 1468.59,
+      "qty": 17,
+      "notional_rs": 23006.1,
+      "risk_rs": 979.96,
+      "trailing_12m": {
+        "total_return": 0.1649,
+        "sharpe": 0.731,
+        "max_drawdown": -0.1335
+      }
+    },
+    {
+      "symbol": "KOTAKBANK.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.2061,
+      "entry_ref": 518.8,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 11.7,
+      "stop_loss": 495.4,
+      "target": 565.61,
+      "qty": 42,
+      "notional_rs": 21789.6,
+      "risk_rs": 982.98,
+      "trailing_12m": {
+        "total_return": 0.2099,
+        "sharpe": 0.957,
+        "max_drawdown": -0.2033
+      }
+    },
+    {
+      "symbol": "LT.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0421,
+      "entry_ref": 4160.0,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 70.51,
+      "stop_loss": 4018.97,
+      "target": 4442.05,
+      "qty": 6,
+      "notional_rs": 24960.0,
+      "risk_rs": 846.15,
+      "trailing_12m": {
+        "total_return": 0.0313,
+        "sharpe": 0.248,
+        "max_drawdown": -0.2435
+      }
+    },
+    {
+      "symbol": "NESTLEIND.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0605,
+      "entry_ref": 1306.0,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 29.24,
+      "stop_loss": 1247.52,
+      "target": 1422.97,
+      "qty": 17,
+      "notional_rs": 22202.0,
+      "risk_rs": 994.22,
+      "trailing_12m": {
+        "total_return": 0.0466,
+        "sharpe": 0.311,
+        "max_drawdown": -0.2422
+      }
+    },
+    {
+      "symbol": "NTPC.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0562,
+      "entry_ref": 322.5,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 7.45,
+      "stop_loss": 307.6,
+      "target": 352.29,
+      "qty": 67,
+      "notional_rs": 21607.5,
+      "risk_rs": 997.98,
+      "trailing_12m": {
+        "total_return": 0.0137,
+        "sharpe": 0.169,
+        "max_drawdown": -0.2657
+      }
+    },
+    {
+      "symbol": "POWERGRID.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0651,
+      "entry_ref": 262.6,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 6.58,
+      "stop_loss": 249.45,
+      "target": 288.9,
+      "qty": 76,
+      "notional_rs": 19957.6,
+      "risk_rs": 999.44,
+      "trailing_12m": {
+        "total_return": 0.0009,
+        "sharpe": 0.113,
+        "max_drawdown": -0.2341
+      }
+    },
+    {
+      "symbol": "SBIN.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.2109,
+      "entry_ref": 1123.0,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 24.91,
+      "stop_loss": 1073.19,
+      "target": 1222.63,
+      "qty": 20,
+      "notional_rs": 22460.0,
+      "risk_rs": 996.3,
+      "trailing_12m": {
+        "total_return": 0.1748,
+        "sharpe": 0.773,
+        "max_drawdown": -0.2211
+      }
+    },
+    {
+      "symbol": "SHRIRAMFIN.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.118,
+      "entry_ref": 913.85,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 29.58,
+      "stop_loss": 854.69,
+      "target": 1032.17,
+      "qty": 16,
+      "notional_rs": 14621.6,
+      "risk_rs": 946.55,
+      "trailing_12m": {
+        "total_return": 0.0877,
+        "sharpe": 0.41,
+        "max_drawdown": -0.2782
+      }
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0854,
+      "entry_ref": 1920.0,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 42.67,
+      "stop_loss": 1834.67,
+      "target": 2090.67,
+      "qty": 11,
+      "notional_rs": 21120.0,
+      "risk_rs": 938.68,
+      "trailing_12m": {
+        "total_return": 0.072,
+        "sharpe": 0.443,
+        "max_drawdown": -0.1305
+      }
+    },
+    {
+      "symbol": "TATASTEEL.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.0072,
+      "entry_ref": 165.6,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 4.6,
+      "stop_loss": 156.4,
+      "target": 184.0,
+      "qty": 108,
+      "notional_rs": 17884.8,
+      "risk_rs": 993.56,
+      "trailing_12m": {
+        "total_return": 0.0023,
+        "sharpe": 0.149,
+        "max_drawdown": -0.2648
+      }
+    },
+    {
+      "symbol": "TECHM.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.2961,
+      "entry_ref": 958.45,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 29.63,
+      "stop_loss": 899.18,
+      "target": 1076.99,
+      "qty": 16,
+      "notional_rs": 15335.2,
+      "risk_rs": 948.31,
+      "trailing_12m": {
+        "total_return": 0.2965,
+        "sharpe": 0.999,
+        "max_drawdown": -0.2469
+      }
+    },
+    {
+      "symbol": "TITAN.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.2106,
+      "entry_ref": 4828.7,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 122.23,
+      "stop_loss": 4584.25,
+      "target": 5317.6,
+      "qty": 4,
+      "notional_rs": 19314.8,
+      "risk_rs": 977.8,
+      "trailing_12m": {
+        "total_return": 0.2438,
+        "sharpe": 0.996,
+        "max_drawdown": -0.1682
+      }
+    },
+    {
+      "symbol": "ULTRACEMCO.NS",
+      "direction": "long",
+      "strategy_weight": 0.0357,
+      "formation_return": 0.1275,
+      "entry_ref": 12307.0,
+      "entry_note": "previous close; backtest fills at next session open",
+      "atr14": 274.69,
+      "stop_loss": 11757.61,
+      "target": 13405.77,
+      "qty": 1,
+      "notional_rs": 12307.0,
+      "risk_rs": 549.39,
+      "trailing_12m": {
+        "total_return": 0.0768,
+        "sharpe": 0.422,
+        "max_drawdown": -0.2061
       }
     }
   ],
