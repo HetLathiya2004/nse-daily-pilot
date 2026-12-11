@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-10T01:47:36.170743+00:00",
-  "generated_at_ist": "2026-12-10T07:17:36.170743+05:30",
-  "data_through": "2026-12-08",
-  "next_session": "2026-12-09",
+  "generated_at_utc": "2026-12-11T04:43:11.854751+00:00",
+  "generated_at_ist": "2026-12-11T10:13:11.854751+05:30",
+  "data_through": "2026-12-10",
+  "next_session": "2026-12-11",
   "universe_listed": 49,
   "symbols_loaded": 49,
   "symbols_failed": [],

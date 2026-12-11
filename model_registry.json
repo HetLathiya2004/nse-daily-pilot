@@ -4114,6 +4114,91 @@
       ],
       "promoted": true,
       "reason": "challenger ts_mom {'lookback': 12} OOS Sharpe 0.087 beats champion xsmom {'formation': 3, 'hold': 3} (-0.642) by >= 0.1"
+    },
+    {
+      "date": "2026-12-11",
+      "is_months": 48,
+      "oos_months": 12,
+      "warmup_months": 16,
+      "capital": 100000.0,
+      "champion": {
+        "strategy": "ts_mom",
+        "params": {
+          "lookback": 12
+        },
+        "oos_metrics": {
+          "total_return": -0.0033,
+          "cagr": -0.0031,
+          "sharpe": 0.069,
+          "max_drawdown": -0.1093,
+          "num_roundtrips": 0,
+          "win_rate": 0.0,
+          "profit_factor": 0.0,
+          "total_costs": 275.49,
+          "num_rebalances": 12
+        }
+      },
+      "contenders": [
+        {
+          "strategy": "xsmom",
+          "params": {
+            "formation": 12,
+            "hold": 1
+          },
+          "is_metrics": {
+            "total_return": 1.2877,
+            "cagr": 0.1768,
+            "sharpe": 0.848,
+            "max_drawdown": -0.2382,
+            "num_roundtrips": 0,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "total_costs": 4331.92,
+            "num_rebalances": 60
+          },
+          "oos_metrics": {
+            "total_return": -0.1004,
+            "cagr": -0.093,
+            "sharpe": -0.303,
+            "max_drawdown": -0.1693,
+            "num_roundtrips": 0,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "total_costs": 502.63,
+            "num_rebalances": 12
+          }
+        },
+        {
+          "strategy": "ts_mom",
+          "params": {
+            "lookback": 12
+          },
+          "is_metrics": {
+            "total_return": 0.9142,
+            "cagr": 0.1363,
+            "sharpe": 0.957,
+            "max_drawdown": -0.168,
+            "num_roundtrips": 0,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "total_costs": 1110.66,
+            "num_rebalances": 60
+          },
+          "oos_metrics": {
+            "total_return": -0.0033,
+            "cagr": -0.0031,
+            "sharpe": 0.069,
+            "max_drawdown": -0.1093,
+            "num_roundtrips": 0,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "total_costs": 275.49,
+            "num_rebalances": 12
+          }
+        }
+      ],
+      "promoted": false,
+      "reason": "challenger ts_mom failed minimum OOS gates (ret=-0.0033, dd=-0.1093, rebal=12) -- champion stays"
     }
   ]
 }
