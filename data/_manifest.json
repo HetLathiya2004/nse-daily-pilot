@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "ok": [
     "ADANIENT.NS",
     "ADANIPORTS.NS",
@@ -66,9 +66,9 @@
       "status": "ok"
     },
     "APOLLOHOSP.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "ASIANPAINT.NS": {
@@ -84,21 +84,21 @@
       "status": "ok"
     },
     "BAJAJ-AUTO.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "BAJAJFINSV.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "BAJFINANCE.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "BEL.NS": {
@@ -114,9 +114,9 @@
       "status": "ok"
     },
     "CIPLA.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "COALINDIA.NS": {
@@ -162,21 +162,21 @@
       "status": "ok"
     },
     "HDFCLIFE.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "HINDALCO.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "HINDUNILVR.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "ICICIBANK.NS": {
@@ -222,9 +222,9 @@
       "status": "ok"
     },
     "LT.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "M&M.NS": {
@@ -318,15 +318,15 @@
       "status": "ok"
     },
     "TECHM.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "TITAN.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "TRENT.NS": {
@@ -336,9 +336,9 @@
       "status": "ok"
     },
     "ULTRACEMCO.NS": {
-      "rows": 2207,
+      "rows": 2208,
       "start": "2018-01-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "status": "ok"
     },
     "WIPRO.NS": {
