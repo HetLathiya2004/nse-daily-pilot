@@ -7,14 +7,14 @@
     "description": "Time-series momentum: hold names with positive trailing lookback-month return (skip 1m), equal weight, else cash.",
     "promoted_on": "2026-12-10",
     "promotions_to_date": 3,
-    "runs_to_date": 50
+    "runs_to_date": 51
   },
   "oos_evidence": {
     "window_months": 12,
     "note": "walk-forward out-of-sample, net of full Indian costs; past OOS performance does not predict future returns",
-    "total_return": -0.0056,
-    "cagr": -0.0052,
-    "sharpe": 0.057,
+    "total_return": 0.0009,
+    "cagr": 0.0008,
+    "sharpe": 0.091,
     "max_drawdown": -0.1093,
     "num_roundtrips": 0,
     "win_rate": 0.0,
@@ -33,7 +33,7 @@
     ],
     [
       1772236800000,
-      101195.98
+      101195.99
     ],
     [
       1774915200000,
@@ -73,29 +73,10 @@
     ],
     [
       1798675200000,
-      99436.64
+      100085.97
     ]
   ],
   "history": [
-    {
-      "date": "2026-10-30",
-      "champion": [
-        "xsmom",
-        {
-          "formation": 3,
-          "hold": 3
-        }
-      ],
-      "challenger": [
-        "ts_mom",
-        {
-          "lookback": 12
-        },
-        -0.32
-      ],
-      "promoted": false,
-      "reason": "challenger ts_mom failed minimum OOS gates (ret=-0.0639, dd=-0.1093, rebal=12) -- champion stays"
-    },
     {
       "date": "2026-11-02",
       "champion": [
@@ -651,6 +632,24 @@
       ],
       "promoted": false,
       "reason": "challenger ts_mom failed minimum OOS gates (ret=-0.0056, dd=-0.1093, rebal=12) -- champion stays"
+    },
+    {
+      "date": "2026-12-15",
+      "champion": [
+        "ts_mom",
+        {
+          "lookback": 12
+        }
+      ],
+      "challenger": [
+        "ts_mom",
+        {
+          "lookback": 12
+        },
+        0.091
+      ],
+      "promoted": false,
+      "reason": "challenger ts_mom OOS Sharpe 0.091 did not beat champion 0.091 by 0.1 -- champion stays"
     }
   ]
 }
