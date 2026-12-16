@@ -4369,6 +4369,91 @@
       ],
       "promoted": false,
       "reason": "challenger ts_mom OOS Sharpe 0.091 did not beat champion 0.091 by 0.1 -- champion stays"
+    },
+    {
+      "date": "2026-12-16",
+      "is_months": 48,
+      "oos_months": 12,
+      "warmup_months": 16,
+      "capital": 100000.0,
+      "champion": {
+        "strategy": "ts_mom",
+        "params": {
+          "lookback": 12
+        },
+        "oos_metrics": {
+          "total_return": 0.0014,
+          "cagr": 0.0013,
+          "sharpe": 0.094,
+          "max_drawdown": -0.1093,
+          "num_roundtrips": 0,
+          "win_rate": 0.0,
+          "profit_factor": 0.0,
+          "total_costs": 275.49,
+          "num_rebalances": 12
+        }
+      },
+      "contenders": [
+        {
+          "strategy": "xsmom",
+          "params": {
+            "formation": 12,
+            "hold": 1
+          },
+          "is_metrics": {
+            "total_return": 1.288,
+            "cagr": 0.1768,
+            "sharpe": 0.848,
+            "max_drawdown": -0.2382,
+            "num_roundtrips": 0,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "total_costs": 4331.92,
+            "num_rebalances": 60
+          },
+          "oos_metrics": {
+            "total_return": -0.1003,
+            "cagr": -0.0929,
+            "sharpe": -0.302,
+            "max_drawdown": -0.1693,
+            "num_roundtrips": 0,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "total_costs": 502.63,
+            "num_rebalances": 12
+          }
+        },
+        {
+          "strategy": "ts_mom",
+          "params": {
+            "lookback": 12
+          },
+          "is_metrics": {
+            "total_return": 0.9233,
+            "cagr": 0.1373,
+            "sharpe": 0.965,
+            "max_drawdown": -0.168,
+            "num_roundtrips": 0,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "total_costs": 1110.66,
+            "num_rebalances": 60
+          },
+          "oos_metrics": {
+            "total_return": 0.0014,
+            "cagr": 0.0013,
+            "sharpe": 0.094,
+            "max_drawdown": -0.1093,
+            "num_roundtrips": 0,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "total_costs": 275.49,
+            "num_rebalances": 12
+          }
+        }
+      ],
+      "promoted": false,
+      "reason": "challenger ts_mom OOS Sharpe 0.094 did not beat champion 0.094 by 0.1 -- champion stays"
     }
   ]
 }
