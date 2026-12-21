@@ -7,14 +7,14 @@
     "description": "Time-series momentum: hold names with positive trailing lookback-month return (skip 1m), equal weight, else cash.",
     "promoted_on": "2026-12-10",
     "promotions_to_date": 3,
-    "runs_to_date": 55
+    "runs_to_date": 56
   },
   "oos_evidence": {
     "window_months": 12,
     "note": "walk-forward out-of-sample, net of full Indian costs; past OOS performance does not predict future returns",
-    "total_return": -0.0038,
-    "cagr": -0.0035,
-    "sharpe": 0.067,
+    "total_return": 0.0015,
+    "cagr": 0.0014,
+    "sharpe": 0.095,
     "max_drawdown": -0.1093,
     "num_roundtrips": 0,
     "win_rate": 0.0,
@@ -61,7 +61,7 @@
     ],
     [
       1790726400000,
-      94423.89
+      94423.9
     ],
     [
       1793404800000,
@@ -69,34 +69,14 @@
     ],
     [
       1795996800000,
-      100804.48
+      100804.49
     ],
     [
       1798675200000,
-      99620.42
+      100150.59
     ]
   ],
   "history": [
-    {
-      "date": "2026-11-06",
-      "champion": [
-        "xsmom",
-        {
-          "formation": 3,
-          "hold": 3
-        }
-      ],
-      "challenger": [
-        "xsmom",
-        {
-          "formation": 3,
-          "hold": 3
-        },
-        -0.045
-      ],
-      "promoted": false,
-      "reason": "challenger xsmom failed minimum OOS gates (ret=-0.0344, dd=-0.2249, rebal=4) -- champion stays"
-    },
     {
       "date": "2026-11-09",
       "champion": [
@@ -645,6 +625,24 @@
       ],
       "promoted": false,
       "reason": "challenger ts_mom failed minimum OOS gates (ret=-0.0038, dd=-0.1093, rebal=12) -- champion stays"
+    },
+    {
+      "date": "2026-12-21",
+      "champion": [
+        "ts_mom",
+        {
+          "lookback": 12
+        }
+      ],
+      "challenger": [
+        "ts_mom",
+        {
+          "lookback": 12
+        },
+        0.095
+      ],
+      "promoted": false,
+      "reason": "challenger ts_mom OOS Sharpe 0.095 did not beat champion 0.095 by 0.1 -- champion stays"
     }
   ]
 }
