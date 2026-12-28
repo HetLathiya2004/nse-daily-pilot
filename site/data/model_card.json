@@ -7,7 +7,7 @@
     "description": "Time-series momentum: hold names with positive trailing lookback-month return (skip 1m), equal weight, else cash.",
     "promoted_on": "2026-12-10",
     "promotions_to_date": 3,
-    "runs_to_date": 60
+    "runs_to_date": 61
   },
   "oos_evidence": {
     "window_months": 12,
@@ -77,26 +77,6 @@
     ]
   ],
   "history": [
-    {
-      "date": "2026-11-13",
-      "champion": [
-        "xsmom",
-        {
-          "formation": 3,
-          "hold": 3
-        }
-      ],
-      "challenger": [
-        "xsmom",
-        {
-          "formation": 3,
-          "hold": 3
-        },
-        0.094
-      ],
-      "promoted": false,
-      "reason": "challenger xsmom failed minimum OOS gates (ret=-0.0049, dd=-0.2249, rebal=4) -- champion stays"
-    },
     {
       "date": "2026-11-16",
       "champion": [
@@ -623,6 +603,24 @@
     },
     {
       "date": "2026-12-25",
+      "champion": [
+        "ts_mom",
+        {
+          "lookback": 12
+        }
+      ],
+      "challenger": [
+        "ts_mom",
+        {
+          "lookback": 12
+        },
+        0.004
+      ],
+      "promoted": false,
+      "reason": "challenger ts_mom failed minimum OOS gates (ret=-0.0157, dd=-0.1093, rebal=12) -- champion stays"
+    },
+    {
+      "date": "2026-12-28",
       "champion": [
         "ts_mom",
         {
