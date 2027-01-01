@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-31T19:05:20.977308+00:00",
-  "generated_at_ist": "2027-01-01T00:35:20.977308+05:30",
-  "data_through": "2026-12-30",
-  "next_session": "2026-12-31",
+  "generated_at_utc": "2027-01-01T19:07:38.229533+00:00",
+  "generated_at_ist": "2027-01-02T00:37:38.229533+05:30",
+  "data_through": "2026-12-31",
+  "next_session": "2027-01-01",
   "universe_listed": 49,
   "symbols_loaded": 49,
   "symbols_failed": [],
-  "positions": 28,
+  "positions": 27,
   "pipeline": "fetch -> tune -> signals: ok"
 }
